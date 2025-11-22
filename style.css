@@ -1,0 +1,46 @@
+body {
+    text-align: center;
+}
+
+div {
+    display: inline-block
+}
+
+.ad1 {
+    border: radius 1em;
+    margin: right 200px;
+}
+
+img {
+    width: 250px;
+    margin-right: 40px;
+}
+
+button {
+    border: none;
+    margin-right: 200px;
+}
+
+#a1 {
+    background-color: plum;
+    color: palevioletred;
+}
+
+#a2 {
+    background-color: aqua;
+    color: navy;
+}
+
+#a3 {
+    background-color: green;
+    color: greenyellow;
+}
+
+h1 {
+    background-color: black;
+    color: white;
+    height: 50px;
+    width: 650px;
+    border-radius: 0.3em;
+}
+#a5{margin-right: 200px;}
